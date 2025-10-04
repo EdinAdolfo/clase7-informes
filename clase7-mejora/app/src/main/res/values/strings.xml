@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="route_reports">reports</string>
+
+
+    <string name="app_name">Clase</string>
+
+
+    <string name="login_screen_text">Iniciar sesión</string>
+    <string name="register_screen_text">Crea tu cuenta</string>
+    <string name="users_screen_title">Usuarios</string>
+
+
+    <string name="fields_name">Nombre</string>
+    <string name="fields_email">Correo electrónico</string>
+    <string name="fields_password">Contraseña</string>
+    <string name="fields_confirm_password">Confirmar contraseña</string>
+    <string name="fields_roles">Roles</string>
+
+
+    <string name="login_screen_login_button">Iniciar sesión</string>
+    <string name="login_screen_register_button">¿No tienes cuenta? Crea una acá</string>
+    <string name="register_screen_register_button">Crear cuenta</string>
+    <string name="action_go_login">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="action_save">Guardar</string>
+
+
+    <string name="fields_required">Campo requerido</string>
+    <string name="validation_email_empty">El correo es requerido</string>
+    <string name="validation_email_invalid">Correo inválido</string>
+    <string name="validation_password_empty">La contraseña es requerida</string>
+    <string name="validation_password_mismatch">Las contraseñas no coinciden</string>
+    <string name="login_screen_success">Inicio de sesión correcto</string>
+    <string name="login_screen_fail">Fallo el inicio de sesión</string>
+    <string name="register_success">Registro exitoso</string>
+    <string name="register_error_prefix">Error: </string>
+
+
+    <string name="route_login">login</string>
+    <string name="route_register">register</string>
+    <string name="route_users">users</string>
+    <string name="route_log_success">logSuccess</string>
+    <string name="route_users_form">users_form</string>
+
+
+    <string name="cd_back">Regresar</string>
+    <string name="cd_user_icon">Ícono de usuario</string>
+    <string name="cd_email_icon">Ícono de correo</string>
+    <string name="cd_password_icon">Ícono de contraseña</string>
+
+    <string name="users_empty">No hay usuarios</string>
+    <string name="users_add">Agregar</string>
+
+    <string name="users_form_title">Nuevo usuario</string>
+    <string name="users_form_subtitle">Completa los campos para guardar</string>
+
+</resources>
